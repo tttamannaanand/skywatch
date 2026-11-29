@@ -1,7 +1,18 @@
 {
- "fetched": "2026-11-28T15:45:13+00:00",
+ "fetched": "2026-11-29T15:45:57+00:00",
  "source": "science.nasa.gov/apod",
  "items": [
+  {
+   "date": "2026-11-29",
+   "title": "Barnard 68: Dark Molecular Cloud",
+   "explanation": "",
+   "copyright": "",
+   "url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/november/barnard68v2_vlt_4000.jpg",
+   "hdurl": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/november/barnard68v2_vlt_4000.jpg",
+   "media_type": "image",
+   "thumbnail_url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/november/barnard68v2_vlt_4000.jpg",
+   "link": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/"
+  },
   {
    "date": "2026-11-28",
    "title": "Apollo 17 VIP Site Anaglyph",
