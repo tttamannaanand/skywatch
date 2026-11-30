@@ -1,7 +1,18 @@
 {
- "fetched": "2026-11-29T15:45:57+00:00",
+ "fetched": "2026-11-30T19:37:00+00:00",
  "source": "science.nasa.gov/apod",
  "items": [
+  {
+   "date": "2026-11-30",
+   "title": "Supermoon Before Star Cluster",
+   "explanation": "Sometimes, the Moon visits the Pleiades. Technically, this means that the orbit of our Moon takes it nearly in front of the famous Pleiades star cluster, which is far in the distance. The technical term for the event is a conjunction, and the Moon is famous for its passings near all planets and several well-known bright stars. The Moon’s tilted and precessing orbit makes occultations — when it passes directly in front of part of the Seven Sisters star cluster — bunchy, with the current epoch starting in 2023 and continuing monthly until 2029. After that, though, the next occultation won’t occur until 2042. Taken from Dhaka, Bangladesh, last week, the featured image is a composite where previous exposures of the Pleiades taken nearby were digitally added to bring up the star cluster’s iconic blue glow. The full Moon captured, known in some cultures as a Beaver Moon, was slightly closer than usual, causing its larger-than-usual appearance known as a supermoon.",
+   "copyright": "Zubuyer Kaolin",
+   "url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/november/BeaverMoon_Keolin_3200.jpg",
+   "hdurl": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/november/BeaverMoon_Keolin_3200.jpg",
+   "media_type": "image",
+   "thumbnail_url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/november/BeaverMoon_Keolin_3200.jpg",
+   "link": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/"
+  },
   {
    "date": "2026-11-29",
    "title": "Barnard 68: Dark Molecular Cloud",
@@ -100,17 +111,6 @@
    "media_type": "image",
    "thumbnail_url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/november/Neptune-South-Pole-Voyager-2_2327x1670.jpg",
    "link": "https://science.nasa.gov/image-article/apod-2026-november-21-voyagers-neptune/"
-  },
-  {
-   "date": "2026-11-20",
-   "title": "V-G-R",
-   "explanation": "On November 17, fans of interstellar spaceflight around planet Earth were invited to shine a message into the night sky. Traced by a flashlight beam switched on and off, the dashes and dots of a Morse code message captured in this time exposure from the Emirates Astronomical Observatory are read V-G-R. That’s a call sign for the Voyager 1 spacecraft currently in interstellar space some 26 billion kilometers away. How long did it take the message to reach humanity’s most distant interstellar spacecraft ? Traveling at the speed of light, the answer is one day. In fact, the Voyager 1 spacecraft was confirmed to reach its one light-day distance milestone on November 18, at 10:16:07 UTC, nearly 50 years after launch in 1977. For extra credit, fans of math can calculate that at one light-day per 50 years, Voyager 1 will reach its one light-year (365 light-days) distance milestone in about 18,250 years.",
-   "copyright": "Apostolos Kyriazis",
-   "url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/november/IMG_4364N_Kyriazis.jpg",
-   "hdurl": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/november/IMG_4364N_Kyriazis.jpg",
-   "media_type": "image",
-   "thumbnail_url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/november/IMG_4364N_Kyriazis.jpg",
-   "link": "https://science.nasa.gov/image-article/apod-2026-november-20-v-g-r/"
   }
  ]
 }
