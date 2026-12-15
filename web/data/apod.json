@@ -1,7 +1,18 @@
 {
- "fetched": "2026-12-13T22:03:52+00:00",
+ "fetched": "2026-12-15T02:26:09+00:00",
  "source": "science.nasa.gov/apod",
  "items": [
+  {
+   "date": "2026-12-14",
+   "title": "Wings of the Seagull Nebula",
+   "explanation": "This celestial seagull seems to have two sets of wings. The most famous wings are colored yellow, visible near the top of the frame, and prominent in many other images of the Seagull Nebula. Dubbed Sh2-296, these wings are thought to be part of a star-forming collision between a wall of existing gas and an expanding shockwave driven by supernovas that occurred only millions of years ago. But the featured deep and wide exposure brings up much more expansive wings that extend to over 10 times the diameter of the full Moon. They are colored red from the glow of hydrogen gas. These wings were likely caused by an older and now fading shockwave driven by supernova s that occurred perhaps millions of years earlier. On the lower right, in blue, is another famous nebula that is, perhaps surprisingly, much smaller: Thor’s Helmet.",
+   "copyright": "Yaguang Wan",
+   "url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/Seagull_Wan_4718.jpg",
+   "hdurl": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/Seagull_Wan_4718.jpg",
+   "media_type": "image",
+   "thumbnail_url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/Seagull_Wan_4718.jpg",
+   "link": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/"
+  },
   {
    "date": "2026-12-13",
    "title": "Geminid Meteors over MAGIC Telescopes",
@@ -100,17 +111,6 @@
    "media_type": "image",
    "thumbnail_url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg",
    "link": "https://science.nasa.gov/image-article/apod-2026-december-5-messengers-first-day/"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Northern Mercury from BepiColombo",
-   "explanation": "Mercury’s shadowy north polar region is captured in this spacecraft selfie. The image was taken by BepiColombo’s Monitoring Camera 1 on 8 January 2025, during its sixth flyby of the Solar System’s innermost planet. Seen left of one of the spacecraft solar arrays are large craters along Mercury’s terminator, the shadow boundary between planetary night and day. Located very near Mercury’s north pole itself, the crater rim walls can cast permanent shadows on the crater floors. That creates some of the coldest places in the Solar System on the planet closest to the Sun ! On November 21, after an 8 year journey through the inner Solar System, the BepiColombo spacecraft achieved orbit around Mercury. That makes it only the second spacecraft from Earth to do so, following the MESSENGER mission that reached Mercury orbit in 2011. This December, BepiColombo will release two separate Mercury orbiters to explore the still enigmatic world, ESA’s Mercury Planetary Orbiter and JAXA’s Mercury Magnetospheric Orbiter.",
-   "copyright": "ESA/BepiColombo/MTM License: CC BY-SA 3.0 IGO",
-   "url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/Mercury_north_pole_bepicolomboM-CAM_1.jpg",
-   "hdurl": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/Mercury_north_pole_bepicolomboM-CAM_1.jpg",
-   "media_type": "image",
-   "thumbnail_url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/Mercury_north_pole_bepicolomboM-CAM_1.jpg",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/"
   }
  ]
 }
