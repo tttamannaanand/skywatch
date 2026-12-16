@@ -1,7 +1,18 @@
 {
- "fetched": "2026-12-16T02:30:51+00:00",
+ "fetched": "2026-12-16T17:27:59+00:00",
  "source": "science.nasa.gov/apod",
  "items": [
+  {
+   "date": "2026-12-16",
+   "title": "LBN 777: the Baby Eagle Nebula",
+   "explanation": "From Baby Eagle to baby stars! Today’s image reveals LBN 777, also known as the Baby Eagle Nebula. Despite being relatively faint, this nebula is listed in Beverly Lynds ’ Catalogue of Bright Nebulas. Its yellow-brown glow is not produced by the cloud itself. Instead, starlight scatters off of tiny dust grains, turning an otherwise dark region of space into a reflection nebula. It is fitting that the Baby Eagle is located in the Taurus Molecular Cloud, a network of cold clouds of dust and molecular hydrogen that clump together to form baby stars. The Baby Eagle Nebula is also known as the Vulture Head Nebula. The habit of seeing familiar forms in the sky connects modern astrophotography with humanity’s oldest sky stories. The Orion Nebula, for example, was seen by the Mayans as a cosmic fire of creation. The Coal Sack Nebula forms the head of the Celestial Emu in some Aboriginal cultures. What creature do you see ?",
+   "copyright": "Nicola Bugin",
+   "url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/11499.png",
+   "hdurl": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/11499.png",
+   "media_type": "image",
+   "thumbnail_url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/11499.png",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/"
+  },
   {
    "date": "2026-12-15",
    "title": "Filaments on the Rotating Sun",
@@ -100,17 +111,6 @@
    "media_type": "image",
    "thumbnail_url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/M31Deep_Kayali_1824.jpg",
    "link": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/"
-  },
-  {
-   "date": "2026-12-06",
-   "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
-   "explanation": "What does the solar wind sound like? A wind of fast moving particles blows out from our Sun, and although space transmits sound poorly, particle impact and variable-field data from NASA’s near-Sun Parker Solar Probe is being translated into sound. The disarming audio track of the featured video recounts several of these reverberations, including spooky-sounding plasma oscillations (heard first), hurricane-sounding whistler mode waves (heard next), and hard-to-describe dispersive chirping waves (heard last). Also impressive is the video’s time-lapse visual track which shows Parker’s view to the side of its sun shield, and where the planets Earth, Jupiter, Mercury and Venus appear in succession, interspersed with bursts of powerful cosmic ray s impacting the imager. The nature of the solar wind near Mercury is surprisingly different from near the Earth, and much study is underway to better understand the differences.",
-   "copyright": "",
-   "url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/SolarWindSounds_Parker.mp4",
-   "hdurl": null,
-   "media_type": "video",
-   "thumbnail_url": null,
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/"
   }
  ]
 }
