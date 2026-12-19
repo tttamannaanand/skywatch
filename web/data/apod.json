@@ -1,11 +1,11 @@
 {
- "fetched": "2026-12-18T13:10:45+00:00",
+ "fetched": "2026-12-19T12:38:31+00:00",
  "source": "science.nasa.gov/apod",
  "items": [
   {
    "date": "2026-12-18",
    "title": "Candidate GRB Lens Pair",
-   "explanation": "Is this one gamma-ray burst or two? On November 15, 2025, satellites in Earth orbit including NASA ‘s Fermi detected a gamma-ray burst (GRB) — which is not unusual because thousands of GRBs have been detected. The next month, on December 14, satellites including NASA’s Fermi and Swift missions detected four GRB s — again not unusual. What is quite unusual is that two of these GRBs came from nearly the same location on the sky and had nearly the same pattern of brightness fluctuations. An exciting claim first made by citizen scientist Cameron Buccellato — who found the pair using AI — is that GRB 251115A and GRB 251214B are really images of the same GRB being gravitationally lensed. If so, this would be the first clear case for the gravitational lensing of GRBs, although independent checking is ongoing. Gravitational lensing of GRBs could, in principle, enable science that includes calibrations of the expansion rate and composition of our universe.",
+   "explanation": "Is this one gamma-ray burst or two? On November 15, 2025, satellites in Earth orbit including NASA ‘s Fermi detected a gamma-ray burst (GRB) — which is not unusual because thousands of GRBs have been detected. The next month, on December 14, satellites including NASA’s Fermi and Swift missions detected four GRB s — again not unusual. What is quite unusual is that two of these GRBs came from nearly the same location on the sky and had nearly the same pattern of brightness fluctuations. An exciting claim first made by citizen scientist Cameron Buccellato — who found the pair using SI — is that GRB 251115A and GRB 251214B are really images of the same GRB being gravitationally lensed. If so, this would be the first clear case for the gravitational lensing of GRBs, although independent checking is ongoing. Gravitational lensing of GRBs could, in principle, enable science that includes calibrations of the expansion rate and composition of our universe.",
    "copyright": "NASA, Fermi Mission, Swift Mission; h/t : D. Palmer",
    "url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/GrbLensB_FermiSwift_3200.jpg",
    "hdurl": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/GrbLensB_FermiSwift_3200.jpg",
@@ -100,17 +100,6 @@
    "media_type": "image",
    "thumbnail_url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/STScI-01M91239P2E7R443PXVB8R7Y3H.jpg",
    "link": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Gaia Discovers Thousands of Potential Exoplanets",
-   "explanation": "Has someone strung up holiday lights across the Milky Way? Today’s video depicts 963 twinkling lights, each associated with a potential exoplanet found by ESA ’s Gaia mission using the transit method. Each dot corresponds to a star system and each blink (exaggerated so we can see) corresponds to a planet passing in front of the star, blocking some of its light. The video is sped up to include 5.5 years of the mission. Over that time, Gaia revealed 9,600 potential planets throughout the Milky Way and the Magellanic Clouds. The majority were discovered with the astrometry method : the wobble of a star as it travels due to the gravitational pull of its planet(s). Only 6,500 exoplanets have been discovered using all detection methods since the first exoplanet discovery in 1992. With more and more exoplanet discoveries — from missions like TESS and Roman to backyard telescopes and enthusiastic citizen scientists — we are understanding more about how our Solar System fits in and why Earth is currently the only known planet to host life.",
-   "copyright": "Credit: ESA/Gaia/DPAC – CC BY-SA 3.0 IGO. ​​​​​​ Acknowledgement: Patryk Kropacz (Adam Mickiewicz University, Poznań), Lukasz Wyrzykowski (Astronomical Observatory, University of Warsaw, Poland/NCBJ, Warsaw, Poland).",
-   "url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/aurora_variable_planetary_transits_offset_4K.mp4",
-   "hdurl": null,
-   "media_type": "video",
-   "thumbnail_url": null,
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/"
   }
  ]
 }
