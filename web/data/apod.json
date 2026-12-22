@@ -1,7 +1,18 @@
 {
- "fetched": "2026-12-21T15:56:12+00:00",
+ "fetched": "2026-12-22T14:28:44+00:00",
  "source": "science.nasa.gov/apod",
  "items": [
+  {
+   "date": "2026-12-22",
+   "title": "Stars Dance and Sing with Gaia",
+   "explanation": "How do stars move across the sky? ESA’s Gaia mission tracked the sky positions of billions of celestial objects over its 11-year mission. Today’s video shows the motion of 8000 randomly selected stars from 2014 to 2020. Two things determine their dance across the sky: 1) proper motion is a star’s movement across the sky due to its true path through the Milky Way, and 2) parallax is the apparent “twirl” caused by Gaia and Earth circling the Sun. Imagine riding a carousel and looking at a donut sign. That sign would appear to move left and right against the distant trees as you spin. That’s parallax ! The actual motion of these stars is tiny — like watching a smartphone from 1,000 km (621 miles) away — and has been amplified over 100,000 times for this video. For the 100 brightest stars, parallax is captured by slow audio pulses, and proper motion by chord loudness.",
+   "copyright": "ESA/Gaia/DPAC; Animation and sonification by Valentin Reichel, background visual created by A. Moitinho.",
+   "url": "https://www.youtube.com/embed/_3pqiS2mtrI?feature=oembed",
+   "hdurl": null,
+   "media_type": "video",
+   "thumbnail_url": null,
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/"
+  },
   {
    "date": "2026-12-21",
    "title": "NGC 1365: The Great Barred Spiral Galaxy",
@@ -89,17 +100,6 @@
    "media_type": "image",
    "thumbnail_url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/GeminidsMagic2_Rosadzinski_6000.jpg",
    "link": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/"
-  },
-  {
-   "date": "2026-12-12",
-   "title": "Phaethon’s Brood",
-   "explanation": "Based on its well-measured orbit, 3200 Phaethon (sounds like FAY-eh-thon) is recognized as the source of the meteoroid stream responsible for the annual Geminid Meteor Shower. Even though most meteor shower parents are comets, 3200 Phaethon is a known and closely tracked near-Earth asteroid with a 1.4 year orbital period. Rocky and sun-baked, its perihelion or closest approach to the Sun is well within the orbit of innermost planet Mercury. In this telescopic field of view, the asteroid’s rapid motion against background stars of the heroic constellation Perseus left a short trail during the two minute total exposure time. The faint parallel streaks of its meteoric children flashed much more quickly across the scene. The family portrait was recorded near the Geminid meteor shower’s very active peak on 2017 December 13. That was just three days before 3200 Phaethon’s historic close approach to planet Earth. This year, the night of December 13/14 should again see the peak of the Geminid Meteor Shower. But the next similar close approach of 3200 Phaethon to our fair planet isn’t expected until 2093. Watch: Geminid Meteor Shower",
-   "copyright": "Mikiya Sato (Nippon Meteor Society)",
-   "url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/MSato_Phaethon-and-Geminids-v1.jpg",
-   "hdurl": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/MSato_Phaethon-and-Geminids-v1.jpg",
-   "media_type": "image",
-   "thumbnail_url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/MSato_Phaethon-and-Geminids-v1.jpg",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/"
   }
  ]
 }

@@ -1,71 +1,71 @@
 {
- "fetched": "2026-12-21T15:56:37+00:00",
+ "fetched": "2026-12-22T14:29:05+00:00",
  "items": [
   {
-   "date": "2026-12-19 00:41:06",
-   "url": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/19/jpg/epic_1b_20261219004555.jpg",
-   "lat": -28.740234,
-   "lon": 171.188965
+   "date": "2026-12-20 00:59:48",
+   "url": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/20/jpg/epic_1b_20261220010436.jpg",
+   "lat": -28.905029,
+   "lon": 167.145996
   },
   {
-   "date": "2026-12-19 02:51:08",
-   "url": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/19/jpg/epic_1b_20261219025557.jpg",
-   "lat": -28.806152,
-   "lon": 138.735352
+   "date": "2026-12-20 03:09:50",
+   "url": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/20/jpg/epic_1b_20261220031438.jpg",
+   "lat": -28.916016,
+   "lon": 134.736328
   },
   {
-   "date": "2026-12-19 05:01:11",
-   "url": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/19/jpg/epic_1b_20261219050559.jpg",
-   "lat": -28.762207,
-   "lon": 106.303711
+   "date": "2026-12-20 05:19:52",
+   "url": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/20/jpg/epic_1b_20261220052441.jpg",
+   "lat": -28.916016,
+   "lon": 102.23877
   },
   {
-   "date": "2026-12-19 07:11:13",
-   "url": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/19/jpg/epic_1b_20261219071601.jpg",
-   "lat": -28.776855,
-   "lon": 73.864746
+   "date": "2026-12-20 07:29:55",
+   "url": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/20/jpg/epic_1b_20261220073443.jpg",
+   "lat": -28.92334,
+   "lon": 69.777832
   },
   {
-   "date": "2026-12-19 09:21:15",
-   "url": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/19/jpg/epic_1b_20261219092604.jpg",
-   "lat": -28.835449,
-   "lon": 41.359863
+   "date": "2026-12-20 09:39:57",
+   "url": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/20/jpg/epic_1b_20261220094446.jpg",
+   "lat": -28.967285,
+   "lon": 37.390137
   },
   {
-   "date": "2026-12-19 11:31:18",
-   "url": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/19/jpg/epic_1b_20261219113606.jpg",
-   "lat": -28.850098,
-   "lon": 8.920898
+   "date": "2026-12-20 11:49:59",
+   "url": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/20/jpg/epic_1b_20261220115448.jpg",
+   "lat": -28.981934,
+   "lon": 4.921875
   },
   {
-   "date": "2026-12-19 13:41:20",
-   "url": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/19/jpg/epic_1b_20261219134609.jpg",
-   "lat": -28.835449,
-   "lon": -23.503418
+   "date": "2026-12-20 14:00:02",
+   "url": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/20/jpg/epic_1b_20261220140451.jpg",
+   "lat": -28.981934,
+   "lon": -27.509766
   },
   {
-   "date": "2026-12-19 15:51:23",
-   "url": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/19/jpg/epic_1b_20261219155612.jpg",
-   "lat": -28.864746,
-   "lon": -55.935059
+   "date": "2026-12-20 16:10:05",
+   "url": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/20/jpg/epic_1b_20261220161453.jpg",
+   "lat": -28.970947,
+   "lon": -60.007324
   },
   {
-   "date": "2026-12-19 18:01:26",
-   "url": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/19/jpg/epic_1b_20261219180614.jpg",
-   "lat": -28.864746,
-   "lon": -88.381348
+   "date": "2026-12-20 18:20:07",
+   "url": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/20/jpg/epic_1b_20261220182456.jpg",
+   "lat": -29.01123,
+   "lon": -92.453613
   },
   {
-   "date": "2026-12-19 20:11:28",
-   "url": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/19/jpg/epic_1b_20261219201617.jpg",
-   "lat": -28.894043,
-   "lon": -120.849609
+   "date": "2026-12-20 20:30:10",
+   "url": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/20/jpg/epic_1b_20261220203458.jpg",
+   "lat": -29.025879,
+   "lon": -124.892578
   },
   {
-   "date": "2026-12-19 22:21:31",
-   "url": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/19/jpg/epic_1b_20261219222619.jpg",
-   "lat": -28.894043,
-   "lon": -153.369141
+   "date": "2026-12-20 22:40:12",
+   "url": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/20/jpg/epic_1b_20261220224501.jpg",
+   "lat": -28.981934,
+   "lon": -157.368164
   }
  ]
 }
