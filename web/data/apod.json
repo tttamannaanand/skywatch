@@ -1,7 +1,18 @@
 {
- "fetched": "2026-12-22T14:28:44+00:00",
+ "fetched": "2026-12-23T14:12:06+00:00",
  "source": "science.nasa.gov/apod",
  "items": [
+  {
+   "date": "2026-12-23",
+   "title": "The Missing Corpse in SNR G156.2+5.7",
+   "explanation": "What is at the center of this supernova remnant? Typically, a nearby supernova remnant (SNR) is discovered with radio. When a star explodes, its expanding shock wave accelerates interstellar electrons to near light-speed! As these electrons spiral around magnetic fields, they radiate radio waves. Today’s visible-light image of SNR G156.2+5.7 required almost 400 hours of exposure. Glowing hydrogen creates the red asymmetric bubble, while wisps of ionized oxygen are seen in blue. This SNR’s unusually faint radio signature suggests it expanded into a “cavity” largely empty of interstellar gas and dust. Instead, it was discovered by ROSAT in X-rays. Massive stars have powerful winds that carve out bubbles in interstellar material, like the proposed cavity. Such a star would have exploded in a core-collapse supernova, leaving behind a neutron star or black hole. Neither has been found. Was the central object expelled ? Does this mean SNR G156.2+5.7 comes from a different type of supernova ? Or is there a missing, faint corpse lurking in its center?",
+   "copyright": "Beman Astrophotography",
+   "url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/SNR_G1562_57.png",
+   "hdurl": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/SNR_G1562_57.png",
+   "media_type": "image",
+   "thumbnail_url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/SNR_G1562_57.png",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/"
+  },
   {
    "date": "2026-12-22",
    "title": "Stars Dance and Sing with Gaia",
@@ -89,17 +100,6 @@
    "media_type": "image",
    "thumbnail_url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/Seagull_Wan_4718.jpg",
    "link": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/"
-  },
-  {
-   "date": "2026-12-13",
-   "title": "Geminid Meteors over MAGIC Telescopes",
-   "explanation": "What’s crashing into Earth’s atmosphere? Last December it was gamma rays from across the universe and asteroid dust from across our Solar System. The dust grains originated from asteroid 3200 Phaethon, which produced last year’s remarkably active Geminid meteor shower. This week, this year’s Geminids should also be quite active. The featured composite wide-angle image collected meteors from thousands of exposures over five mid-December nights last year. The flashing meteor streak s can be traced back to the shower’s sky radiant in the constellation Gemini. Also visible are the central band of our Milky Way Galaxy and iconic nebulas in the adjacent constellation Orion. Conversely, traveling at the speed of light, cosmic gamma rays impacting Earth’s atmosphere generated showers too, but showers of high-energy particles. Like with meteors, these even briefer flashes of light can also be traced back to the direction of the initial incoming gamma ray. Tracking these faster flashes are the foreground dishes of the LST -1 and MAGIC telescope s, Earth-based gamma-ray observatories on the Canary Island of La Palma, Spain.",
-   "copyright": "Marcin Rosadziński",
-   "url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/GeminidsMagic2_Rosadzinski_6000.jpg",
-   "hdurl": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/GeminidsMagic2_Rosadzinski_6000.jpg",
-   "media_type": "image",
-   "thumbnail_url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/GeminidsMagic2_Rosadzinski_6000.jpg",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/"
   }
  ]
 }
