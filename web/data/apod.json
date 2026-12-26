@@ -1,7 +1,18 @@
 {
- "fetched": "2026-12-25T14:10:30+00:00",
+ "fetched": "2026-12-26T13:35:37+00:00",
  "source": "science.nasa.gov/apod",
  "items": [
+  {
+   "date": "2026-12-26",
+   "title": "Starry Night by Jean-François Millet",
+   "explanation": "An atmospheric nocturnal landscape from around 1850, this oil painting is the work of French artist Jean-François Millet. It features a dramatic and astronomical dark night sky with shooting stars, also known as meteors, along with bright star Sirius in the constellation Canis Major on the left. Stars of the belt and sword of Orion shine at the right above a landscape with a path through the faintly lit countryside. The path leads toward trees and a cart in silhouette on the horizon. Millet was raised in a farming family in Normandy and is known for his paintings of rural scenes and peasant life. His Starry Night was painted after the artist moved to Barbizon, about 30 kilometers southeast of any 19th century light pollution from Paris, the original City of Light. Millet wrote to his brother, “If only you knew how beautiful the night is … the calm and grandeur of it are so awesome that I find that I actually feel overwhelmed.” Later, Dutch artist Vincent van Gogh, an admirer of Millet’s work, painted two moving starry nights.",
+   "copyright": "Digital reproduction: Yale University Art Gallery – Text Acknowledgement: Letty Bonnell",
+   "url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg",
+   "hdurl": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg",
+   "media_type": "image",
+   "thumbnail_url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/"
+  },
   {
    "date": "2026-12-25",
    "title": "Star Forming Region S106: The Celestial Snow Angel",
@@ -78,17 +89,6 @@
    "media_type": "image",
    "thumbnail_url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/Nogales_Geminidas.jpeg",
    "link": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "LBN 777: the Baby Eagle Nebula",
-   "explanation": "From Baby Eagle to baby stars! Today’s image reveals LBN 777, also known as the Baby Eagle Nebula. Despite being relatively faint, this nebula is listed in Beverly Lynds ’ Catalogue of Bright Nebulas. Its yellow-brown glow is not produced by the cloud itself. Instead, starlight scatters off of tiny dust grains, turning an otherwise dark region of space into a reflection nebula. It is fitting that the Baby Eagle is located in the Taurus Molecular Cloud, a network of cold clouds of dust and molecular hydrogen that clump together to form baby stars. The Baby Eagle Nebula is also known as the Vulture Head Nebula. The habit of seeing familiar forms in the sky connects modern astrophotography with humanity’s oldest sky stories. The Orion Nebula, for example, was seen by the Mayans as a cosmic fire of creation. The Coal Sack Nebula forms the head of the Celestial Emu in some Aboriginal cultures. What creature do you see ?",
-   "copyright": "Nicola Bugin",
-   "url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/11499.png",
-   "hdurl": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/11499.png",
-   "media_type": "image",
-   "thumbnail_url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/11499.png",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/"
   }
  ]
 }
