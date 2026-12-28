@@ -1,7 +1,18 @@
 {
- "fetched": "2026-12-27T13:48:41+00:00",
+ "fetched": "2026-12-28T17:05:06+00:00",
  "source": "science.nasa.gov/apod",
  "items": [
+  {
+   "date": "2026-12-28",
+   "title": "Moon Corona, Halo, and Arcs over Manitoba",
+   "explanation": "Yes, but could you get to work on time if the Moon looked like this? As the photographer was preparing to drive to work, refraction, reflection, and even diffraction of moonlight from millions of falling ice crystals turned the familiar icon of our Moon into a menagerie of other-worldly halos and arcs. The featured scene was captured with three combined exposures in 2020 on a cold winter morning in Manitoba, Canada. The colorful rings are a corona caused by diffraction by small drops of water or ice near the direction of the Moon. Outside of that, a 22-degree halo was created by moonlight refracting through six-sided cylindrical ice crystals. To the sides are moon dogs, caused by light refracting through thin, flat, six-sided ice platelets as they flittered toward the ground. Visible at the top and bottom of the 22-degree halo are upper and lower tangent arcs, created by moonlight refracting through nearly horizontal hexagon al ice cylinders. A few minutes later, from a field just off the road to work, the halo and arcs had disappeared, the sky had returned to normal — with the exception of a single faint moon dog. Jigsaw Challenge: Astronomy Puzzle of the Day",
+   "copyright": "Brent Mckean",
+   "url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/MoonHalo_Mckean_5612.jpg",
+   "hdurl": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/MoonHalo_Mckean_5612.jpg",
+   "media_type": "image",
+   "thumbnail_url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/MoonHalo_Mckean_5612.jpg",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/"
+  },
   {
    "date": "2026-12-26",
    "title": "Starry Night by Jean-François Millet",
@@ -67,17 +78,6 @@
    "media_type": "image",
    "thumbnail_url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg",
    "link": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/"
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Candidate GRB Lens Pair",
-   "explanation": "Is this one gamma-ray burst or two? On November 15, 2025, satellites in Earth orbit including NASA ‘s Fermi detected a gamma-ray burst (GRB) — which is not unusual because thousands of GRBs have been detected. The next month, on December 14, satellites including NASA’s Fermi and Swift missions detected four GRB s — again not unusual. What is quite unusual is that two of these GRBs came from nearly the same location on the sky and had nearly the same pattern of brightness fluctuations. An exciting claim first made by citizen scientist Cameron Buccellato — who found the pair using SI — is that GRB 251115A and GRB 251214B are really images of the same GRB being gravitationally lensed. If so, this would be the first clear case for the gravitational lensing of GRBs, although independent checking is ongoing. Gravitational lensing of GRBs could, in principle, enable science that includes calibrations of the expansion rate and composition of our universe.",
-   "copyright": "NASA, Fermi Mission, Swift Mission; h/t : D. Palmer",
-   "url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/GrbLensB_FermiSwift_3200.jpg",
-   "hdurl": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/GrbLensB_FermiSwift_3200.jpg",
-   "media_type": "image",
-   "thumbnail_url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/GrbLensB_FermiSwift_3200.jpg",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/"
   }
  ]
 }
