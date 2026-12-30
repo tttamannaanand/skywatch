@@ -1,7 +1,18 @@
 {
- "fetched": "2026-12-29T15:19:08+00:00",
+ "fetched": "2026-12-30T14:37:26+00:00",
  "source": "science.nasa.gov/apod",
  "items": [
+  {
+   "date": "2026-12-30",
+   "title": "Geminids Above the Road to a New Year",
+   "explanation": "How does the Earth shower? Today’s composite picture captures the Geminids Meteor Shower streaking across the southern China sky over 40 minutes on December 15th, 2026. As Earth orbits the Sun, it passes through the dust and rock left behind by comets and asteroids. For the Geminids, the parent body is asteroid 3200 Phaethon. Each grain slams into Earth’s atmosphere at tens of kilometers per second, or tens of thousands of miles per hour, heating the air and glowing briefly. Where the road meets the sky along the horizon, the Carina Nebula and the Milky Way add a quieter shower of light. Earth is also bathed in less visible “showers”: energetic particles from the Sun, cosmic rays from supernovas and black holes, and heaps of neutrinos from many sources. Look for more meteor showers in the New Year! The Quadrantids will peak around January 3rd with limited interference from moonlight.",
+   "copyright": "Likai Lin",
+   "url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/geminids_puer.jpg",
+   "hdurl": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/geminids_puer.jpg",
+   "media_type": "image",
+   "thumbnail_url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/geminids_puer.jpg",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/"
+  },
   {
    "date": "2026-12-28",
    "title": "Moon Corona, Halo, and Arcs over Manitoba",
@@ -67,17 +78,6 @@
    "media_type": "image",
    "thumbnail_url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/NGC1365_Bayliss.jpg",
    "link": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/"
-  },
-  {
-   "date": "2026-12-20",
-   "title": "Solstice: A Year of California Sunsets",
-   "explanation": "Does the Sun always set in the same direction? No. As the months change, the direction toward the setting Sun changes, too. The featured image shows the direction of sunset every month from December 2024 to December 2025 as seen from Santa Monica, California, USA. The camera is always facing west, with north toward the right and south toward the left. Although the Sun always sets in the west in general, it sets furthest to the south of west on the December solstice, and furthest north of west on the June solstice. Tomorrow is the December solstice, the day of least sunlight in the Northern Hemisphere and of most sunlight in the Southern Hemisphere. Solar heating and stored energy in the Earth’s surface and atmosphere are near their lowest during winter, making the winter months usually the coldest of the year. On the brighter side, in the north, daylight hours will now increase every day until June.",
-   "copyright": "Aaron Wilhelm",
-   "url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg",
-   "hdurl": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg",
-   "media_type": "image",
-   "thumbnail_url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/"
   }
  ]
 }
